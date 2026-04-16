@@ -147,3 +147,4 @@ if (class_exists('Aws\S3\S3Client')) {
 if (version_compare(PHP_VERSION, '7.4.0', '>=')) {
     echo "PHP Version: ✅ " . PHP_VERSION . " (meets requirements)\n";
 } else {
+}    echo "PHP Version: ❌ " . PHP_VERSION . " (requires PHP 7.4 or higher)\n";
