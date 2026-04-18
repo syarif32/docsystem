@@ -18,7 +18,7 @@ class UserSeeder extends Seeder
         User::factory()->create([
             'name' => 'System Administrator',
             'username' => 'admin',
-            'email' => 'admin@stegolock.local',
+            'email' => 'admin@gmail.com',
             'password' => Hash::make('admin123'),
             'role' => 'admin',
         ]);
@@ -35,8 +35,8 @@ class UserSeeder extends Seeder
         // Regular user accounts
         User::factory()->create([
             'name' => 'John Doe',
-            'username' => 'john.doe',
-            'email' => 'john.doe@stegolock.local',
+            'username' => 'owner',
+            'email' => 'owner@gmail.com',
             'password' => Hash::make('user123'),
             'role' => 'user',
         ]);
